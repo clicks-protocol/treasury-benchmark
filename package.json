@@ -1,0 +1,46 @@
+{
+  "name": "@clicks-protocol/treasury-benchmark",
+  "version": "0.1.0",
+  "description": "Treasury Efficiency Score (TES) — on-chain benchmark for how efficiently an AI agent uses its USDC",
+  "main": "dist/tes.js",
+  "type": "module",
+  "bin": {
+    "tes": "dist/tes.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx src/tes.ts 0xf873BB73e10D24cD3CF9bBed917F5E2d07dA8B80 --json"
+  },
+  "keywords": [
+    "treasury",
+    "benchmark",
+    "agent",
+    "ai",
+    "defi",
+    "base",
+    "usdc",
+    "yield",
+    "clicks-protocol"
+  ],
+  "homepage": "https://github.com/clicks-protocol/clicks-protocol/tree/main/treasury-benchmark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clicks-protocol/clicks-protocol",
+    "directory": "treasury-benchmark"
+  },
+  "license": "MIT",
+  "author": "Clicks Protocol <hello@clicksprotocol.xyz>",
+  "dependencies": {
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}
